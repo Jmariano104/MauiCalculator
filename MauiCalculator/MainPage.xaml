@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiCalculator.MainPage">
+
+    
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+        <Entry x:Name="Display"
+           Text="0"
+           HorizontalOptions="Fill"
+           FontSize="40"
+           HorizontalTextAlignment="End"
+           IsReadOnly="True"
+           />
+        <Grid ColumnDefinitions="*,*,*,*"
+          RowDefinitions="Auto">
+            <Button Text="C" Grid.Column="0" Clicked="OnClearAll"/>
+            <Button Text="⌫" Grid.Column="1" Clicked="OnBackspace"/>
+            <Button Text="%" Grid.Column="2" Clicked="OnOperator"/>
+            <Button Text="/" Grid.Column="3" Clicked="OnOperator"/>
+        </Grid>
+        <Grid ColumnDefinitions="*,*,*,*"
+          RowDefinitions="Auto">
+            <Button Text="7" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="8" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="9" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="*" Grid.Column="3" Clicked="OnOperator"/>
+        </Grid>
+        <Grid ColumnDefinitions="*,*,*,*"
+          RowDefinitions="Auto">
+            <Button Text="4" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="5" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="6" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="-" Grid.Column="3" Clicked="OnOperator"/>
+        </Grid>
+        <Grid ColumnDefinitions="*,*,*,*"
+          RowDefinitions="Auto">
+            <Button Text="1" Grid.Column="0" Clicked="OnNumber"/>
+            <Button Text="2" Grid.Column="1" Clicked="OnNumber"/>
+            <Button Text="3" Grid.Column="2" Clicked="OnNumber"/>
+            <Button Text="+" Grid.Column="3" Clicked="OnOperator"/>
+        </Grid>
+        <Grid ColumnDefinitions="*,*,*,*"
+          RowDefinitions="Auto">
+            <Button Text="0" Grid.Column="0" Grid.ColumnSpan="2" Clicked="OnNumber"/>
+            <Button Text="." Grid.Column="2" Clicked="OnDot"/>
+            <Button Text="=" Grid.Column="3" Clicked="OnEqual"/>
+        </Grid>
+
+
+    </VerticalStackLayout>
+    
+
+</ContentPage>
